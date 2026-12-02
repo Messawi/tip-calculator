@@ -1,5 +1,7 @@
 # Lab 2 — TDD Tip Calculator (Starter)
 
+![CI](https://github.com/Messawi/tip-calculator/actions/workflows/ci.yml/badge.svg)
+
 You'll build three small functions **test-first**. Don't worry about a blank
 page — the function stubs and one sample test are already here.
 
